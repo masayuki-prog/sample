@@ -3,32 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>こまよせ夏祭り 2025</title>
+<title>こまよせ夏祭り 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --primary: #E8472A;
-    --primary-dark: #C23520;
-    --primary-light: #FDECEA;
-    --amber: #F5A623;
-    --amber-light: #FEF6E4;
-    --teal: #1A9E75;
-    --teal-light: #E2F5EE;
-    --purple: #6B4FBB;
-    --purple-light: #F0EDFB;
-    --bg: #FFFCF8;
+    --primary: #1E90C9;
+    --primary-dark: #1573A3;
+    --primary-light: #E7F4FB;
+    --sun: #FFC93C;
+    --sun-light: #FFF7E1;
+    --cloud: #FFFFFF;
+    --teal: #1AA88B;
+    --teal-light: #E2F7F1;
+    --coral: #FF8166;
+    --coral-light: #FFEDE8;
+    --bg: #F4FAFE;
     --surface: #FFFFFF;
-    --surface2: #FFF8F2;
-    --border: rgba(232,71,42,0.12);
-    --border2: rgba(232,71,42,0.22);
-    --text: #1A1108;
-    --text2: #6B5740;
-    --text3: #A08870;
+    --surface2: #EEF8FD;
+    --border: rgba(30,144,201,0.14);
+    --border2: rgba(30,144,201,0.26);
+    --text: #0E2A38;
+    --text2: #50707F;
+    --text3: #8AA6B2;
     --radius: 16px;
     --radius-sm: 10px;
-    --shadow: 0 2px 12px rgba(232,71,42,0.08);
+    --shadow: 0 2px 14px rgba(30,144,201,0.10);
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -42,7 +43,7 @@
 
   /* ===== HEADER ===== */
   header {
-    background: var(--primary);
+    background: linear-gradient(180deg, #2BA3DE 0%, #5FC1EA 55%, #9CDCF2 100%);
     padding: 0;
     position: relative;
     overflow: hidden;
@@ -51,70 +52,47 @@
   .header-pattern {
     position: absolute; inset: 0;
     background-image:
-      radial-gradient(circle at 20% 50%, rgba(255,255,255,0.06) 0%, transparent 50%),
-      radial-gradient(circle at 80% 50%, rgba(255,255,255,0.06) 0%, transparent 50%);
+      radial-gradient(circle at 15% 30%, rgba(255,255,255,0.35) 0%, transparent 45%),
+      radial-gradient(circle at 85% 20%, rgba(255,255,255,0.25) 0%, transparent 40%);
   }
 
-  .lantern-row {
-    display: flex;
-    justify-content: center;
-    gap: 0;
-    padding: 0 16px;
-    position: relative;
-  }
-
-  .lantern {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0;
-  }
-
-  .lantern-string {
-    width: 1px;
-    height: 14px;
-    background: rgba(255,255,255,0.5);
-  }
-
-  .lantern-body {
-    width: 22px;
-    height: 30px;
-    background: #FFD54F;
-    border-radius: 11px;
-    border: 1.5px solid rgba(255,180,0,0.6);
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .lantern-body::before {
-    content: '';
+  .sun-icon {
     position: absolute;
-    top: 4px; left: 4px; right: 4px; bottom: 4px;
-    background: rgba(255,255,255,0.2);
-    border-radius: 7px;
+    top: 14px; right: 18px;
+    width: 46px; height: 46px;
+    z-index: 1;
   }
 
-  .lantern-body.red { background: #FF5252; border-color: rgba(200,0,0,0.4); }
-  .lantern-tail { width: 1px; height: 6px; background: rgba(255,255,255,0.4); }
+  .cloud-row {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 16px 0;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cloud {
+    opacity: 0.85;
+  }
 
   .header-content {
-    padding: 12px 20px 24px;
+    padding: 10px 20px 26px;
     text-align: center;
     position: relative;
+    z-index: 2;
   }
 
   .header-date-badge {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    background: rgba(255,255,255,0.18);
-    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.85);
+    border: 1px solid rgba(255,255,255,0.6);
     border-radius: 20px;
     padding: 4px 14px;
     font-size: 12px;
-    color: rgba(255,255,255,0.95);
+    color: var(--primary-dark);
+    font-weight: 700;
     margin-bottom: 10px;
   }
 
@@ -124,20 +102,22 @@
     color: #fff;
     line-height: 1.2;
     letter-spacing: 0.04em;
-    text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    text-shadow: 0 2px 10px rgba(20,100,140,0.35);
     margin-bottom: 4px;
   }
 
   .header-sub {
     font-size: 13px;
-    color: rgba(255,255,255,0.8);
+    color: rgba(255,255,255,0.95);
+    font-weight: 500;
+    text-shadow: 0 1px 4px rgba(20,100,140,0.3);
     margin-bottom: 14px;
   }
 
   .lang-toggle {
     display: inline-flex;
-    background: rgba(255,255,255,0.18);
-    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.3);
+    border: 1px solid rgba(255,255,255,0.5);
     border-radius: 20px;
     overflow: hidden;
   }
@@ -147,7 +127,7 @@
     font-size: 12px;
     font-family: inherit;
     font-weight: 700;
-    color: rgba(255,255,255,0.7);
+    color: rgba(255,255,255,0.85);
     background: none;
     border: none;
     cursor: pointer;
@@ -156,8 +136,8 @@
   }
 
   .lang-btn.active {
-    background: rgba(255,255,255,0.95);
-    color: var(--primary);
+    background: #fff;
+    color: var(--primary-dark);
     border-radius: 18px;
   }
 
@@ -170,12 +150,14 @@
     top: 0;
     z-index: 100;
     box-shadow: var(--shadow);
+    overflow-x: auto;
   }
 
   .nav-btn {
     flex: 1;
+    min-width: 70px;
     padding: 12px 4px;
-    font-size: 12px;
+    font-size: 11.5px;
     font-family: inherit;
     font-weight: 700;
     color: var(--text3);
@@ -188,6 +170,7 @@
     flex-direction: column;
     align-items: center;
     gap: 3px;
+    white-space: nowrap;
   }
 
   .nav-btn .nav-icon { font-size: 18px; }
@@ -197,7 +180,7 @@
   .section { display: none; padding: 16px; }
   .section.active { display: block; }
 
-  /* ===== MAP SECTION ===== */
+  /* ===== CARDS ===== */
   .section-card {
     background: var(--surface);
     border-radius: var(--radius);
@@ -261,7 +244,7 @@
   }
 
   .map-container {
-    background: #FFF8F0;
+    background: #EAF7FB;
     overflow: hidden;
   }
 
@@ -349,7 +332,7 @@
 
   .menu-row:last-child { border-bottom: none; }
   .menu-name { color: var(--text); }
-  .menu-price { color: var(--primary); font-weight: 700; }
+  .menu-price { color: var(--primary-dark); font-weight: 700; }
 
   /* ===== SCHEDULE SECTION ===== */
   .stage-tabs {
@@ -460,7 +443,7 @@
   }
 
   .badge-now { background: var(--primary); color: #fff; }
-  .badge-next { background: var(--amber-light); color: #8B5E04; }
+  .badge-next { background: var(--sun-light); color: #8A6400; }
 
   /* ===== INFO SECTION ===== */
   .info-grid {
@@ -483,8 +466,8 @@
   .info-card-value { font-size: 14px; font-weight: 700; color: var(--text); line-height: 1.4; }
 
   .notice-card {
-    background: var(--amber-light);
-    border: 1px solid rgba(245,166,35,0.3);
+    background: var(--sun-light);
+    border: 1px solid rgba(255,201,60,0.4);
     border-radius: var(--radius-sm);
     padding: 12px 14px;
     margin-bottom: 10px;
@@ -496,6 +479,61 @@
   .notice-icon { font-size: 18px; flex-shrink: 0; }
   .notice-text { font-size: 13px; color: var(--text); line-height: 1.6; }
   .notice-title { font-weight: 700; margin-bottom: 2px; }
+
+  /* ===== SPONSORS SECTION ===== */
+  .sponsor-intro {
+    font-size: 13px;
+    color: var(--text2);
+    padding: 14px 14px 4px;
+    line-height: 1.6;
+  }
+
+  .sponsor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .sponsor-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 12px;
+    text-align: center;
+    text-decoration: none;
+    color: var(--text);
+    transition: all 0.18s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .sponsor-card:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+  }
+
+  .sponsor-logo {
+    width: 48px; height: 48px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px;
+    background: var(--surface2);
+  }
+
+  .sponsor-name {
+    font-size: 12.5px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .sponsor-link-icon {
+    font-size: 11px;
+    color: var(--primary);
+  }
 
   /* ===== FOOTER ===== */
   footer {
@@ -519,11 +557,27 @@
 
 <header>
   <div class="header-pattern"></div>
-  <div class="lantern-row" id="lanternRow"></div>
+  <svg class="sun-icon" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="22" fill="#FFC93C"/>
+    <g stroke="#FFC93C" stroke-width="5" stroke-linecap="round">
+      <line x1="50" y1="8" x2="50" y2="20"/>
+      <line x1="50" y1="80" x2="50" y2="92"/>
+      <line x1="8" y1="50" x2="20" y2="50"/>
+      <line x1="80" y1="50" x2="92" y2="50"/>
+      <line x1="20" y1="20" x2="28" y2="28"/>
+      <line x1="72" y1="72" x2="80" y2="80"/>
+      <line x1="80" y1="20" x2="72" y2="28"/>
+      <line x1="28" y1="72" x2="20" y2="80"/>
+    </g>
+  </svg>
+  <div class="cloud-row">
+    <svg class="cloud" width="64" height="28" viewBox="0 0 64 28"><ellipse cx="18" cy="18" rx="16" ry="10" fill="#fff"/><ellipse cx="34" cy="13" rx="14" ry="12" fill="#fff"/><ellipse cx="48" cy="19" rx="13" ry="9" fill="#fff"/></svg>
+    <svg class="cloud" width="46" height="20" viewBox="0 0 46 20" style="margin-top:8px"><ellipse cx="13" cy="13" rx="11" ry="7" fill="#fff"/><ellipse cx="25" cy="9" rx="10" ry="9" fill="#fff"/><ellipse cx="35" cy="13" rx="9" ry="6" fill="#fff"/></svg>
+  </div>
   <div class="header-content">
     <div class="header-date-badge">
       <span>🗓</span>
-      <span id="headerDate">2025年8月15日（金）〜16日（土）</span>
+      <span id="headerDate">2026年8月22日（土）</span>
     </div>
     <div class="header-title" id="headerTitle">こまよせ夏祭り</div>
     <div class="header-sub" id="headerSub">駒寄小学校・校庭 / 16:00〜20:00</div>
@@ -542,6 +596,10 @@
   <button class="nav-btn" data-sec="schedule" onclick="switchSection('schedule')">
     <span class="nav-icon">📅</span>
     <span id="navSched">スケジュール</span>
+  </button>
+  <button class="nav-btn" data-sec="sponsors" onclick="switchSection('sponsors')">
+    <span class="nav-icon">🤝</span>
+    <span id="navSponsors">協賛企業</span>
   </button>
   <button class="nav-btn" data-sec="info" onclick="switchSection('info')">
     <span class="nav-icon">ℹ</span>
@@ -566,20 +624,20 @@
     </div>
     <div class="map-container">
       <svg id="mapSvg" viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg">
-        <rect width="600" height="320" fill="#FFF8F0"/>
-        <rect x="0" y="272" width="600" height="48" fill="#E8F5E9"/>
-        <text x="300" y="298" text-anchor="middle" font-size="11" fill="#639922" font-family="sans-serif">公園・芝生エリア</text>
-        <rect x="20" y="18" width="560" height="245" rx="12" fill="none" stroke="#F5C4B3" stroke-width="1.5" stroke-dasharray="6,4"/>
-        <text x="300" y="13" text-anchor="middle" font-size="10" fill="#D85A30" font-family="sans-serif">── 会場エリア ──</text>
-        <rect x="240" y="108" width="120" height="66" rx="8" fill="#FAC775" fill-opacity="0.3" stroke="#EF9F27" stroke-width="1"/>
-        <text x="300" y="139" text-anchor="middle" font-size="11" fill="#854F0B" font-family="sans-serif">メインステージ</text>
-        <text x="300" y="155" text-anchor="middle" font-size="10" fill="#BA7517" font-family="sans-serif">19:00 花火</text>
-        <line x1="20" y1="192" x2="580" y2="192" stroke="#F5C4B3" stroke-width="1" stroke-dasharray="4,4"/>
-        <text x="578" y="188" text-anchor="end" font-size="9" fill="#D85A30" font-family="sans-serif">通路</text>
-        <rect x="58" y="225" width="52" height="18" rx="4" fill="#fff" stroke="#D85A30" stroke-width="0.5"/>
-        <text x="84" y="238" text-anchor="middle" font-size="9" fill="#993C1D" font-family="sans-serif">入口 / EXIT</text>
-        <rect x="490" y="225" width="52" height="18" rx="4" fill="#fff" stroke="#D85A30" stroke-width="0.5"/>
-        <text x="516" y="238" text-anchor="middle" font-size="9" fill="#993C1D" font-family="sans-serif">出口 / EXIT</text>
+        <rect width="600" height="320" fill="#EAF7FB"/>
+        <rect x="0" y="272" width="600" height="48" fill="#DFF3E9"/>
+        <text x="300" y="298" text-anchor="middle" font-size="11" fill="#3B9A6E" font-family="sans-serif">校庭・芝生エリア</text>
+        <rect x="20" y="18" width="560" height="245" rx="12" fill="none" stroke="#9CD4E8" stroke-width="1.5" stroke-dasharray="6,4"/>
+        <text x="300" y="13" text-anchor="middle" font-size="10" fill="#1573A3" font-family="sans-serif">── 会場エリア ──</text>
+        <rect x="240" y="108" width="120" height="66" rx="8" fill="#FFC93C" fill-opacity="0.25" stroke="#FFB627" stroke-width="1"/>
+        <text x="300" y="139" text-anchor="middle" font-size="11" fill="#8A6400" font-family="sans-serif">メインステージ</text>
+        <text x="300" y="155" text-anchor="middle" font-size="10" fill="#A37A00" font-family="sans-serif">19:00 花火</text>
+        <line x1="20" y1="192" x2="580" y2="192" stroke="#9CD4E8" stroke-width="1" stroke-dasharray="4,4"/>
+        <text x="578" y="188" text-anchor="end" font-size="9" fill="#1573A3" font-family="sans-serif">通路</text>
+        <rect x="58" y="225" width="52" height="18" rx="4" fill="#fff" stroke="#1E90C9" stroke-width="0.5"/>
+        <text x="84" y="238" text-anchor="middle" font-size="9" fill="#1573A3" font-family="sans-serif">入口 / EXIT</text>
+        <rect x="490" y="225" width="52" height="18" rx="4" fill="#fff" stroke="#1E90C9" stroke-width="0.5"/>
+        <text x="516" y="238" text-anchor="middle" font-size="9" fill="#1573A3" font-family="sans-serif">出口 / EXIT</text>
         <g id="stallLayer"></g>
       </svg>
     </div>
@@ -603,6 +661,18 @@
       <button class="stab" data-stage="info" id="tabInfo">📢 インフォ</button>
     </div>
     <div class="timeline" id="timeline"></div>
+  </div>
+</div>
+
+<!-- SPONSORS SECTION -->
+<div class="section" id="sec-sponsors">
+  <div class="section-card">
+    <div class="card-header">
+      <div class="card-header-icon">🤝</div>
+      <span id="sponsorTitle">協賛企業</span>
+    </div>
+    <div class="sponsor-intro" id="sponsorIntro">こまよせ夏祭りは、以下の企業様のご協賛により開催されています。</div>
+    <div class="sponsor-grid" id="sponsorGrid"></div>
   </div>
 </div>
 
@@ -655,8 +725,8 @@
 </div>
 
 <footer>
-  <div>© 2025 こまよせ夏祭り実行委員会</div>
-  <div style="margin-top:4px">お問い合わせ: info@minami-matsuri.example.com</div>
+  <div>© 2026 こまよせ夏祭り実行委員会</div>
+  <div style="margin-top:4px">お問い合わせ: info@komayose-matsuri.example.com</div>
 </footer>
 
 <script>
@@ -708,44 +778,41 @@ const schedules = {
   ]
 };
 
-const catColors = {food:"#FAECE7",drink:"#FAEEDA",game:"#E1F5EE",other:"#EEEDFE"};
-const catText   = {food:"#712B13",drink:"#633806",game:"#085041",other:"#3C3489"};
+const sponsors = [
+  {name:{ja:"駒寄商店会",en:"Komayose Shopping Assoc."},icon:"🏪",url:"#"},
+  {name:{ja:"こまよせ信用金庫",en:"Komayose Credit Union"},icon:"🏦",url:"#"},
+  {name:{ja:"丸光建設株式会社",en:"Maruko Construction Co."},icon:"🏗",url:"#"},
+  {name:{ja:"のぞみ薬局",en:"Nozomi Pharmacy"},icon:"💊",url:"#"},
+  {name:{ja:"駒寄青果店",en:"Komayose Produce"},icon:"🥬",url:"#"},
+  {name:{ja:"さくらクリニック",en:"Sakura Clinic"},icon:"🏥",url:"#"},
+  {name:{ja:"こまよせ自動車",en:"Komayose Motors"},icon:"🚗",url:"#"},
+  {name:{ja:"フレッシュ駒寄",en:"Fresh Komayose"},icon:"🛒",url:"#"},
+];
+
+const catColors = {food:"#FFEDE8",drink:"#FFF7E1",game:"#E2F7F1",other:"#E7F4FB"};
+const catText   = {food:"#9A3A22",drink:"#8A6400",game:"#0E6E58",other:"#1573A3"};
 const catLabels = {
   ja:{food:"食べ物",drink:"飲み物",game:"ゲーム",other:"その他"},
   en:{food:"Food",drink:"Drinks",game:"Games",other:"Other"}
 };
-const dotColors = {main:"#E8472A",kids:"#1A9E75",info:"#6B4FBB"};
+const dotColors = {main:"#1E90C9",kids:"#1AA88B",info:"#FF8166"};
 
 let lang = "ja";
 let activeId = null;
 let activeCat = "all";
 let activeStage = "main";
 
-// ===== LANTERNS =====
-(function() {
-  const row = document.getElementById("lanternRow");
-  const colors = ["red","","red","","red","","red","","red","","red","","red","","red"];
-  const count = Math.min(15, Math.floor(window.innerWidth / 40) + 2);
-  for(let i = 0; i < count; i++) {
-    const l = document.createElement("div");
-    l.className = "lantern";
-    const isRed = i % 2 === 0;
-    l.innerHTML = `<div class="lantern-string"></div><div class="lantern-body${isRed?" red":""}"></div><div class="lantern-tail"></div>`;
-    l.style.flex = "1";
-    row.appendChild(l);
-  }
-})();
-
 // ===== LANG =====
 const i18n = {
   ja: {
-    navMap:"屋台マップ", navSched:"スケジュール", navInfo:"インフォ",
+    navMap:"屋台マップ", navSched:"スケジュール", navSponsors:"協賛企業", navInfo:"インフォ",
     mapTitle:"屋台配置マップ", filterLabel:"絞り込み:",
     fbAll:"すべて", fbFood:"食べ物", fbDrink:"飲み物", fbGame:"ゲーム", fbOther:"その他",
     mapHint:"屋台アイコンをタップするとメニューが表示されます",
     schedTitle:"タイムスケジュール",
     tabMain:"🎤 メインステージ", tabKids:"🎪 こども広場", tabInfo:"📢 インフォ",
-    headerDate:"2025年8月15日（金）〜16日（土）",
+    sponsorTitle:"協賛企業", sponsorIntro:"こまよせ夏祭りは、以下の企業様のご協賛により開催されています。",
+    headerDate:"2026年8月22日（土）",
     headerTitle:"こまよせ夏祭り", headerSub:"駒寄小学校・校庭 / 16:00〜20:00",
     infoLocLabel:"開催場所", infoLocVal:"駒寄小学校<br>校庭",
     infoTimeLabel:"開催時間", infoAccessLabel:"アクセス", infoAccessVal:"南駅 徒歩5分",
@@ -756,13 +823,14 @@ const i18n = {
     badgeNow:"いま", badgeNext:"次のイベント",
   },
   en: {
-    navMap:"Map", navSched:"Schedule", navInfo:"Info",
+    navMap:"Map", navSched:"Schedule", navSponsors:"Sponsors", navInfo:"Info",
     mapTitle:"Stall Map", filterLabel:"Filter:",
     fbAll:"All", fbFood:"Food", fbDrink:"Drinks", fbGame:"Games", fbOther:"Other",
     mapHint:"Tap a stall icon to see its menu",
     schedTitle:"Event Schedule",
     tabMain:"🎤 Main Stage", tabKids:"🎪 Kids' Area", tabInfo:"📢 Info",
-    headerDate:"August 15 (Fri) – 16 (Sat), 2025",
+    sponsorTitle:"Our Sponsors", sponsorIntro:"The Komayose Summer Festival is made possible thanks to the generous support of these companies.",
+    headerDate:"August 22 (Sat), 2026",
     headerTitle:"Komayose Summer Festival", headerSub:"Komayose Elementary School / 4:00 PM – 8:00 PM",
     infoLocLabel:"Venue", infoLocVal:"Komayose<br>Elementary School",
     infoTimeLabel:"Hours", infoAccessLabel:"Access", infoAccessVal:"5 min walk from Minami Station",
@@ -778,7 +846,7 @@ function setLang(l) {
   lang = l;
   document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.textContent === (l==="ja"?"日本語":"English")));
   const t = i18n[l];
-  ["navMap","navSched","navInfo","mapTitle","filterLabel","fbAll","fbFood","fbDrink","fbGame","fbOther","mapHint","schedTitle","tabMain","tabKids","tabInfo","headerDate","headerTitle","headerSub","infoLocLabel","infoTimeLabel","infoAccessLabel","infoParkLabel","noticeTitle","noticeBody","noticeTitle2","noticeBody2","noticeTitle3","noticeBody3"].forEach(k => {
+  ["navMap","navSched","navSponsors","navInfo","mapTitle","filterLabel","fbAll","fbFood","fbDrink","fbGame","fbOther","mapHint","schedTitle","tabMain","tabKids","tabInfo","sponsorTitle","sponsorIntro","headerDate","headerTitle","headerSub","infoLocLabel","infoTimeLabel","infoAccessLabel","infoParkLabel","noticeTitle","noticeBody","noticeTitle2","noticeBody2","noticeTitle3","noticeBody3"].forEach(k => {
     const el = document.getElementById(k);
     if(el) el.innerHTML = t[k];
   });
@@ -787,6 +855,7 @@ function setLang(l) {
   document.getElementById("infoParkVal").innerHTML = t.infoParkVal;
   renderMap();
   renderTimeline();
+  renderSponsors();
   if(activeId) showPopup();
 }
 
@@ -810,8 +879,8 @@ function renderMap() {
 
     const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
     c.setAttribute("cx", s.x); c.setAttribute("cy", s.y); c.setAttribute("r", "22");
-    c.setAttribute("fill", activeId === s.id ? "#E8472A" : "#fff");
-    c.setAttribute("stroke", activeId === s.id ? "#C23520" : "#F5C4B3");
+    c.setAttribute("fill", activeId === s.id ? "#1E90C9" : "#fff");
+    c.setAttribute("stroke", activeId === s.id ? "#1573A3" : "#9CD4E8");
     c.setAttribute("stroke-width", activeId === s.id ? "2.5" : "1.5");
 
     const em = document.createElementNS("http://www.w3.org/2000/svg", "text");
@@ -822,7 +891,7 @@ function renderMap() {
     const lb = document.createElementNS("http://www.w3.org/2000/svg", "text");
     lb.setAttribute("x", s.x); lb.setAttribute("y", s.y + 36);
     lb.setAttribute("text-anchor", "middle"); lb.setAttribute("font-size", "10");
-    lb.setAttribute("fill", activeId === s.id ? "#C23520" : "#A08870");
+    lb.setAttribute("fill", activeId === s.id ? "#1573A3" : "#8AA6B2");
     lb.setAttribute("font-family", "sans-serif");
     const n = s.name[lang];
     lb.textContent = n.length > 7 ? n.slice(0, 7) + "…" : n;
@@ -911,7 +980,7 @@ function renderTimeline() {
     return `<div class="tl-row">
       <div class="tl-time">${e.time}</div>
       <div class="tl-axis">
-        <div class="tl-dot" style="background:${isNow?"#E8472A":isNext?"#F5A623":"transparent"};border-color:${isNow?"#C23520":isNext?"#D4881A":dot}"></div>
+        <div class="tl-dot" style="background:${isNow?"#1E90C9":isNext?"#FFC93C":"transparent"};border-color:${isNow?"#1573A3":isNext?"#D4A300":dot}"></div>
         ${hasNext ? `<div class="tl-line"></div>` : ""}
       </div>
       <div class="tl-card${isNow?" now":""}">
@@ -931,9 +1000,22 @@ document.getElementById("stageTabs").addEventListener("click", e => {
   renderTimeline();
 });
 
+// ===== SPONSORS =====
+function renderSponsors() {
+  const grid = document.getElementById("sponsorGrid");
+  grid.innerHTML = sponsors.map(s => `
+    <a class="sponsor-card" href="${s.url}" target="_blank" rel="noopener">
+      <div class="sponsor-logo">${s.icon}</div>
+      <div class="sponsor-name">${s.name[lang]}</div>
+      <div class="sponsor-link-icon">🔗</div>
+    </a>
+  `).join("");
+}
+
 // ===== INIT =====
 renderMap();
 renderTimeline();
+renderSponsors();
 </script>
 </body>
 </html>
